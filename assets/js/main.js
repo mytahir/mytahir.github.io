@@ -126,8 +126,9 @@
   });
 
   // Porfolio isotope and filter
+  var portfolioIsotope;
   $(window).on('load', function() {
-    var portfolioIsotope = $('.portfolio-container').isotope({
+    portfolioIsotope = $('.portfolio-container').isotope({
       itemSelector: '.portfolio-item',
       layoutMode: 'fitRows'
     });
@@ -141,6 +142,14 @@
       });
     });
 
+  });
+
+  $(document).on('click', '.nav-menu a, .mobile-nav a', function() {
+    if (this.hash === '#portfolio' && portfolioIsotope) {
+      setTimeout(function() {
+        portfolioIsotope.isotope('layout');
+      }, 400);
+    }
   });
 
   // Initiate venobox (lightbox feature used in portofilo)

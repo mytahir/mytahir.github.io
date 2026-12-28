@@ -774,7 +774,63 @@ section .container {
   position: relative;
   overflow: hidden;
   z-index: 1;
-  background: rgba(0, 0, 0, 0.6);
+  background: rgba(9, 32, 58, 0.85);
+  border-radius: 6px;
+  border: 1px solid rgba(18, 214, 64, 0.18);
+}
+
+.portfolio .portfolio-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.portfolio .portfolio-item h4.project-title {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.portfolio .portfolio-item p.project-subtitle {
+  color: #9bb1c9;
+  font-size: 12px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.skill-badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.skill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: #f4f7fa;
+  border: 1px solid #d9e2ec;
+  border-radius: 6px;
+  color: #09203a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.skill-badge img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.skill-badge i {
+  font-size: 22px;
+  color: #1c7d32;
 }
 
 .portfolio .portfolio-wrap::before {
